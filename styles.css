@@ -559,7 +559,7 @@ body{
   display:inline-block;
   margin:2px auto 14px;
   padding:7px 18px;
-  border-radius:999px;
+  border-radius:0;
   background:rgba(255,255,255,.6);
   border:1px solid var(--panel-border);
   color:var(--title);
@@ -806,7 +806,7 @@ nav{
   min-width:0;
 }
 
-/* Base look shared by every pill-shaped button/link across the whole site:
+/* Base look shared by every button/link across the whole site:
    the "About"/"Portfolio" links, email/LinkedIn/resume buttons, the art
    gallery toggle buttons, and the "back to home" links */
 .link,
@@ -822,7 +822,7 @@ nav{
   width:min(100%,520px);  /* full width up to a 520px cap, overridden smaller inside .nav-row */
   padding:15px 22px;
   border:none;
-  border-radius:999px;
+  border-radius:0;
   text-decoration:none;
   font:inherit;
   font-weight:600;
@@ -1012,7 +1012,7 @@ img{
 .skill-tag{
   display:inline-block;
   padding:6px 14px;
-  border-radius:999px;
+  border-radius:0;
   background:var(--paper, rgba(255,255,255,.7));
   border:1px solid var(--panel-border);
   font-size:.85rem;
