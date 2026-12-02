@@ -821,7 +821,7 @@ nav{
   gap:.55rem;
   width:min(100%,520px);  /* full width up to a 520px cap, overridden smaller inside .nav-row */
   padding:15px 22px;
-  border:none;
+  border:3px solid #000;
   border-radius:0;
   text-decoration:none;
   font:inherit;
@@ -1014,7 +1014,7 @@ img{
   padding:6px 14px;
   border-radius:0;
   background:var(--paper, rgba(255,255,255,.7));
-  border:1px solid var(--panel-border);
+  border:2px solid #000;
   font-size:.85rem;
   color:var(--text);
 }
