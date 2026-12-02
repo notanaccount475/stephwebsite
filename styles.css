@@ -28,9 +28,9 @@ html{
    Changing a value here updates it site-wide, instead of hunting down
    every place a color was used. */
 :root{
-  --sky-top:#FBD9EA;      /* background gradient: top of the sky, now pink */
-  --sky-mid:#CFEFFB;      /* background gradient: middle of the sky, blue */
-  --sky-bottom:#EAF7FB;   /* background gradient: bottom, palest blue */
+  --sky-top:#D94C7F;      /* background gradient: top, saturated pink */
+  --sky-mid:#3FA9D9;      /* background gradient: middle, vibrant blue */
+  --sky-bottom:#2B88B5;   /* background gradient: bottom, deeper blue */
   --panel:rgba(255,249,241,.92);      /* the cream card background (.wrap) */
   --panel-border:rgba(243,198,220,.7); /* soft pink border used on cards/dividers */
   --title:#E0668F;        /* main pink accent color, used for headings + primary buttons */
