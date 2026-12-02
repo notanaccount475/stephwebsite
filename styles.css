@@ -28,14 +28,14 @@ html{
    Changing a value here updates it site-wide, instead of hunting down
    every place a color was used. */
 :root{
-  --sky-top:#D94C7F;      /* background gradient: top, saturated pink */
-  --sky-mid:#3FA9D9;      /* background gradient: middle, vibrant blue */
-  --sky-bottom:#2B88B5;   /* background gradient: bottom, deeper blue */
+  --sky-top:#FBD9EA;      /* background gradient: top of the sky, now pink */
+  --sky-mid:#CFEFFB;      /* background gradient: middle of the sky, blue */
+  --sky-bottom:#EAF7FB;   /* background gradient: bottom, palest blue */
   --panel:rgba(255,249,241,.92);      /* the cream card background (.wrap) */
   --panel-border:rgba(243,198,220,.7); /* soft pink border used on cards/dividers */
   --title:#E0668F;        /* main pink accent color, used for headings + primary buttons */
-  --text:#FFFFFF;         /* body text color (white) */
-  --text-soft:#E8E8E8;    /* slightly softer white, used for photo captions */
+  --text:#8C6239;         /* body text color (warm brown) */
+  --text-soft:#A97C55;    /* slightly lighter brown, used for photo captions */
   --white:#fff;
   --shadow:0 18px 45px rgba(224,102,143,.18);      /* big soft shadow under the main card */
   --shadow-soft:0 10px 22px rgba(224,102,143,.14);  /* smaller shadow under buttons */
