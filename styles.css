@@ -80,7 +80,7 @@ body{
   padding:36px 30px 40px;
   text-align:center;
   background:var(--panel);
-  border:1px solid var(--panel-border);
+  border:3px solid #000;
   border-radius:32px;
   box-shadow:var(--shadow);
   backdrop-filter:blur(2px);
@@ -408,7 +408,7 @@ body{
 .content-block{
   margin:0 auto 8px;
   background:rgba(255,255,255,.42);
-  border:1px solid var(--panel-border);
+  border:3px solid #000;
   border-radius:22px;
   padding:24px 28px 26px;
   backdrop-filter:blur(14px);
@@ -576,7 +576,7 @@ body{
   margin:4px auto 14px;
   border-radius:50%;
   object-fit:cover;   /* crops the photo to fill the circle without stretching it */
-  border:4px solid var(--white);
+  border:3px solid #000;
   box-shadow:0 10px 24px rgba(224,102,143,.22);
   position:relative;
 }
@@ -826,8 +826,8 @@ nav{
   text-decoration:none;
   font:inherit;
   font-weight:600;
-  color:var(--title);
-  background:linear-gradient(180deg, var(--white), var(--btn));
+  color:var(--white);
+  background:var(--title);
   box-shadow:var(--shadow-soft);
   transition:transform .18s ease, background .18s ease, box-shadow .18s ease, color .18s ease;
   cursor:pointer;
@@ -873,18 +873,18 @@ nav{
 }
 
 .social-button.email{
-  background:linear-gradient(180deg, var(--green1), var(--green2));
-  color:#0B4A26;   /* deep green, readable on the pale mint at rest */
+  background:var(--green2);
+  color:var(--white);
 }
 
 .social-button.linkedin{
-  background:linear-gradient(180deg, var(--blue1), var(--blue2));
-  color:#06345F;   /* deep navy, readable on the pale blue at rest */
+  background:var(--blue2);
+  color:var(--white);
 }
 
 .social-button.resume{
-  background:linear-gradient(180deg, #FFE9A8, #F2C230);
-  color:#7a5b0a;
+  background:#F2C230;
+  color:#000;
 }
 
 /* Brand-color hover states: at rest each button wears the soft pastel
@@ -903,35 +903,28 @@ nav{
    text throughout. The resume button has no brand to match, so it just
    deepens its own gold and keeps its dark text. */
 .social-button.email:hover{
-  background:linear-gradient(180deg, #4CB56A, #34A853);
-  /* Text stays dark green (does NOT flip to white like LinkedIn below):
-     white on Gmail's mid-tone green is only ~2.6-3:1, below AA. Gmail's
-     own UI uses dark marks on green for the same reason. Dark green text
-     on the saturated green stays high-contrast in the hover state. */
+  background:#34A853;
 }
 
 .social-button.linkedin:hover{
-  background:linear-gradient(180deg, #2A7CD4, #0A66C2);
-  color:var(--white);   /* LinkedIn's blue is dark enough that white text
-                            clears AA (~4.3-5.7:1) */
+  background:#0A66C2;
 }
 
 .social-button.resume:hover{
-  background:linear-gradient(180deg, #FCDC7A, #E8B01E);
+  background:#E8B01E;
 }
 
 /* Stronger/bolder version of .link, used for the "Portfolio" link at the
-   bottom of the landing page — solid pink fill instead of the plain
-   white/pink gradient, so it visually outranks the "About" link next to it */
+   bottom of the landing page */
 .link-primary{
   color:var(--white);
-  background:linear-gradient(180deg, #ff9fc7, var(--title));
+  background:var(--title);
   box-shadow:0 12px 26px rgba(224,102,143,.28);
   font-weight:700;
 }
 
 .link-primary:hover{
-  background:linear-gradient(180deg, #ffb0d2, #d1567f);
+  background:#d1567f;
 }
 
 /* The "About" link is left mostly as default, just slightly less opaque
@@ -970,7 +963,7 @@ img{
   padding:24px 28px;
   margin-bottom:26px;
   background:rgba(255,255,255,.5);
-  border:1px solid var(--panel-border);
+  border:3px solid #000;
   border-radius:22px;
 }
 
@@ -1110,7 +1103,7 @@ img{
   text-align:left;
   overflow:hidden;  /* clips the thumbnail's corners to match the card's border-radius */
   background:rgba(255,255,255,.5);
-  border:1px solid var(--panel-border);
+  border:3px solid #000;
   border-radius:22px;
 }
 
@@ -1415,7 +1408,7 @@ img{
   width:100%;
   max-width:220px;
   border-radius:24px;
-  border:4px solid var(--white);
+  border:3px solid #000;
   box-shadow:0 12px 26px rgba(224,102,143,.2);
   margin:0 auto 18px;
 }
@@ -1423,7 +1416,7 @@ img{
 /* The "Favorites" card sitting under the photo in the sidebar */
 .quickfacts{
   background:rgba(255,255,255,.45);
-  border:1px solid var(--panel-border);
+  border:3px solid #000;
   border-radius:22px;
   padding:18px 20px 6px;
   text-align:left;
