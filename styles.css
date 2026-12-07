@@ -34,9 +34,9 @@ html{
   --panel:rgba(255,249,241,.92);      /* the cream card background (.wrap) */
   --panel-border:rgba(243,198,220,.7); /* soft pink border used on cards/dividers */
   --title:#E0668F;        /* main pink accent color, used for headings + primary buttons */
-  --text:#8C6239;         /* body text color (warm brown) */
-  --text-soft:#A97C55;    /* slightly lighter brown, used for captions */
-  --ink:#5A3A22;          /* dark brown text for anything sitting on a light panel */
+  --text:#1F1A17;         /* body text color (near-black, so it pops on the pastel split) */
+  --text-soft:#3A2E26;    /* dark warm gray, used for captions */
+  --ink:#1F1A17;          /* near-black text for anything sitting on a light panel */
   --ink-title:#B8437A;    /* deep pink headings on light panels */
   --white:#fff;
   --shadow:0 18px 45px rgba(224,102,143,.18);      /* big soft shadow under the main card */
