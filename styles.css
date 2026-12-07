@@ -36,6 +36,8 @@ html{
   --title:#E0668F;        /* main pink accent color, used for headings + primary buttons */
   --text:#FFFFFF;         /* body text color (white, so it reads on the saturated background) */
   --text-soft:#FFFFFF;    /* caption text, also white */
+  --ink:#5A3A22;          /* dark brown text for anything sitting on a light panel */
+  --ink-title:#B8437A;    /* deep pink headings on light panels */
   --white:#fff;
   --shadow:0 18px 45px rgba(224,102,143,.18);      /* big soft shadow under the main card */
   --shadow-soft:0 10px 22px rgba(224,102,143,.14);  /* smaller shadow under buttons */
@@ -378,7 +380,7 @@ body{
 }
 
 .quick-link:hover{
-  color:var(--title);
+  color:var(--white);
   text-decoration:underline;
 }
 
@@ -394,7 +396,7 @@ body{
 }
 
 .quick-link-primary:hover{
-  color:var(--title);
+  color:var(--white);
 }
 
 /* Soft panel look for every content-block, on any page — same card
@@ -562,7 +564,7 @@ body{
   border-radius:0;
   background:rgba(255,255,255,.6);
   border:1px solid var(--panel-border);
-  color:var(--title);
+  color:var(--ink);
   font-family:"Quicksand", sans-serif;
   font-weight:600;
   font-size:.85rem;
@@ -644,7 +646,7 @@ body{
 h1,
 h2{
   margin:0 0 18px;
-  color:var(--title);
+  color:var(--white);
   line-height:1.15;
   font-family:"Baloo 2", "Trebuchet MS", sans-serif;
   font-weight:700;
@@ -686,7 +688,7 @@ p{
    black bold text */
 p strong,
 li strong{
-  color:var(--title);
+  color:var(--white);
   font-weight:700;
 }
 
@@ -701,7 +703,7 @@ li strong{
    underline keep it legible without the heavy default underline sitting
    right on the descenders. */
 .inline-link{
-  color:var(--title);
+  color:var(--white);
   text-decoration:underline;
   text-decoration-thickness:1px;
   text-underline-offset:3px;
@@ -732,7 +734,7 @@ li strong{
   font-family:"Baloo 2", sans-serif;
   font-weight:700;
   font-size:1.15rem;
-  color:var(--title);
+  color:var(--white);
   line-height:1.35;
 }
 
@@ -1721,3 +1723,24 @@ img{
     top:-18px;
   }
 }
+
+/* ---- Visibility pass ----
+   The page background is a hard pink/blue split, so text placed directly
+   on it is white (via --text). Anything on a light translucent panel
+   (.content-block, cards, the eyebrow pill) takes dark ink so it stays
+   readable. Buttons keep their own colors and are excluded from the ink rule. */
+.content-block, .content-block :not(button):not(.art-btn):not(.link):not(.back-link):not(.social-button),
+.history-card, .history-card :not(button),
+.project-card, .project-card :not(button),
+.quickfacts, .quickfacts :not(button),
+.skill-tag, .about-page ul, .about-page ul :not(button){
+  color:var(--ink);
+}
+.content-block h2, .content-block h3, .content-block strong,
+.history-card h2, .history-card strong,
+.project-card a, .project-title-static, .skill-label,
+.about-page .vol-link, .content-block .inline-link,
+.quickfacts strong, .about-page ul strong{
+  color:var(--ink-title);
+}
+
