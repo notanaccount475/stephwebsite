@@ -291,6 +291,12 @@ body{
   content:none;
 }
 
+/* About page: bear ears removed at the owner's request. */
+.about-page .wrap::before,
+.about-page .wrap::after{
+  content:none;
+}
+
 /* Site header: name/photo on the left, quick-nav pills pinned to the
    top-right — the standard "logo left, nav right" pattern real sites use.
    Wraps to stacked on mobile (see the @media rule near the bottom). */
