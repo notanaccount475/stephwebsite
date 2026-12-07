@@ -1729,11 +1729,11 @@ img{
    on it is white (via --text). Anything on a light translucent panel
    (.content-block, cards, the eyebrow pill) takes dark ink so it stays
    readable. Buttons keep their own colors and are excluded from the ink rule. */
-.content-block, .content-block :not(button):not(.art-btn):not(.link):not(.back-link):not(.social-button),
-.history-card, .history-card :not(button),
-.project-card, .project-card :not(button),
-.quickfacts, .quickfacts :not(button),
-.skill-tag, .about-page ul, .about-page ul :not(button){
+.content-block, .content-block :not(button):not(h2):not(h3):not(.art-btn):not(.link):not(.back-link):not(.social-button),
+.history-card, .history-card :not(button):not(h2):not(h3),
+.project-card, .project-card :not(button):not(h2):not(h3),
+.quickfacts, .quickfacts :not(button):not(h2):not(h3),
+.skill-tag, .about-page ul, .about-page ul :not(button):not(h2):not(h3){
   color:var(--ink);
 }
 .content-block h2, .content-block h3, .content-block strong,
