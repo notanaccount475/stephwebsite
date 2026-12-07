@@ -34,8 +34,8 @@ html{
   --panel:rgba(255,249,241,.92);      /* the cream card background (.wrap) */
   --panel-border:rgba(243,198,220,.7); /* soft pink border used on cards/dividers */
   --title:#E0668F;        /* main pink accent color, used for headings + primary buttons */
-  --text:#FFFFFF;         /* body text color (white, so it reads on the saturated background) */
-  --text-soft:#FFFFFF;    /* caption text, also white */
+  --text:#8C6239;         /* body text color (warm brown) */
+  --text-soft:#A97C55;    /* slightly lighter brown, used for captions */
   --ink:#5A3A22;          /* dark brown text for anything sitting on a light panel */
   --ink-title:#B8437A;    /* deep pink headings on light panels */
   --white:#fff;
@@ -68,7 +68,7 @@ body{
   background:
     radial-gradient(circle at 12% 18%, rgba(255,255,255,.9), transparent 22%),
     radial-gradient(circle at 88% 78%, rgba(255,255,255,.7), transparent 26%),
-    linear-gradient(90deg, #E0668F 50%, #3FA9D9 50%);
+    linear-gradient(90deg, #FBD9EA 50%, #CFEFFB 50%);
   background-attachment:fixed;
 }
 
@@ -380,7 +380,7 @@ body{
 }
 
 .quick-link:hover{
-  color:var(--white);
+  color:#B8437A;
   text-decoration:underline;
 }
 
@@ -396,7 +396,7 @@ body{
 }
 
 .quick-link-primary:hover{
-  color:var(--white);
+  color:#B8437A;
 }
 
 /* Soft panel look for every content-block, on any page — same card
@@ -646,7 +646,7 @@ body{
 h1,
 h2{
   margin:0 0 18px;
-  color:var(--white);
+  color:#B8437A;
   line-height:1.15;
   font-family:"Baloo 2", "Trebuchet MS", sans-serif;
   font-weight:700;
@@ -688,7 +688,7 @@ p{
    black bold text */
 p strong,
 li strong{
-  color:var(--white);
+  color:#B8437A;
   font-weight:700;
 }
 
@@ -703,7 +703,7 @@ li strong{
    underline keep it legible without the heavy default underline sitting
    right on the descenders. */
 .inline-link{
-  color:var(--white);
+  color:#B8437A;
   text-decoration:underline;
   text-decoration-thickness:1px;
   text-underline-offset:3px;
@@ -734,7 +734,7 @@ li strong{
   font-family:"Baloo 2", sans-serif;
   font-weight:700;
   font-size:1.15rem;
-  color:var(--white);
+  color:#B8437A;
   line-height:1.35;
 }
 
